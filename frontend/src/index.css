@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Avenir Next", "Segoe UI", "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: linear-gradient(180deg, #f8fbff 0%, #eef6ff 48%, #fffdf8 100%);
+  color: #0f172a;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #38bdf8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0ea5e9;
+}
+
+::selection {
+  background: rgba(14, 165, 233, 0.2);
+  color: #0f172a;
+}
+
+/* Animated gradient */
+@keyframes gradient {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+.gradient-animation {
+  background: linear-gradient(
+        to right,
+        #0369a1,
+        #06b6d4,
+        #14b8a6
+  );
+  background-size: 200% auto;
+  animation: gradient 3s linear infinite;
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+/* Fix for gradient text cutoff */
+h1 span.bg-clip-text {
+  padding-bottom: 0.15em;
+  display: inline-block;
+}
+
+.subtitle {
+  margin-top: 0;
+}
+
+/* Custom animation delays */
+.animate-delay-300 {
+  animation-delay: 300ms;
+}
+
+.animate-delay-600 {
+  animation-delay: 600ms;
+}
+
+/* Custom animation durations */
+.animate-duration-2000 {
+  animation-duration: 2000ms;
+}
+
+.animate-duration-3000 {
+  animation-duration: 3000ms;
+}

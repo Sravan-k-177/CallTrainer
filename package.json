@@ -1,0 +1,19 @@
+{
+  "private": true,
+  "scripts": {
+    "dev": "bash ./scripts/dev.sh",
+    "start": "bash ./scripts/dev.sh",
+    "frontend": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "backend": "backend/venv/bin/python backend/app.py"
+  },
+  "dependencies": {
+    "axios": "^1.8.1",
+    "lucide-react": "^0.477.0",
+    "react-router-dom": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/react-router": "^5.1.20",
+    "@types/react-router-dom": "^5.3.3"
+  }
+}
